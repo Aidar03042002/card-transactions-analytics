@@ -1,4 +1,4 @@
-\# Card Transactions Analytics
+Card Transactions Analytics
 
 
 
@@ -6,19 +6,19 @@ Analysis of synthetic card transaction data: decline patterns, anomaly detection
 
 
 
-\## Goal
+Goal
 
 Find out which factors drive transaction declines and how to detect unusual spikes.
 
 
 
-\## Tools
+Tools
 
 Python (pandas), SQL, Power BI
 
 
 
-\## Status
+Status
 
 In progress
 
