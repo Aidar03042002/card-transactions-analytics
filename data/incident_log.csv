@@ -1,0 +1,4 @@
+incident_id,name,start,end,issuer_bank,channel,terminal_id,response_code,inject_prob
+1,Issuer outage,2026-09-12 14:00,2026-09-12 16:00,Bank C,,,91,0.6
+2,Faulty POS terminal,2026-09-20 08:00,2026-09-21 08:00,,POS,POS_0042,96,0.7
+3,Over-aggressive e-commerce fraud rule at night,2026-09-25 02:00,2026-09-25 06:00,,ECOM,,05,0.5
