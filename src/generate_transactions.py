@@ -86,14 +86,14 @@ INCIDENTS = [
     },
     {
         "incident_id": 3,
-        "name": "Over-aggressive e-commerce fraud rule at night",
-        "start": "2026-09-25 02:00",
-        "end": "2026-09-25 06:00",
+        "name": "Over-aggressive e-commerce fraud rule (subtle, evening)",
+        "start": "2026-09-25 18:00",
+        "end": "2026-09-26 02:00",
         "issuer_bank": None,
         "channel": "ECOM",
         "terminal_id": None,
         "response_code": "05",
-        "inject_prob": 0.50,
+        "inject_prob": 0.08,
     },
 ]
 
