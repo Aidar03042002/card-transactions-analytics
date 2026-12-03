@@ -1,0 +1,4 @@
+incident_id,name,detected,best_z,detected_by,hours_to_alert
+1,Issuer outage,True,20.3,issuer_bank / 60min,1.0
+2,Faulty POS terminal,True,12.6,terminal_id / 1440min,16.0
+3,"Over-aggressive e-commerce fraud rule (subtle, evening)",True,4.9,channel / 240min,6.0
